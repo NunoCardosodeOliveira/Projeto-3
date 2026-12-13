@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript - Operadores e Math</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Operadores Aritméticos e Math</h1>
+        <p>Aprende JavaScript através de exemplos práticos.</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>1. Operadores Aritméticos</h2>
+            <p>Permitem fazer contas em JavaScript.</p>
+            <ul>
+                <li><strong>+</strong> Adição</li>
+                <li><strong>-</strong> Subtração</li>
+                <li><strong>*</strong> Multiplicação</li>
+                <li><strong>/</strong> Divisão</li>
+                <li><strong>%</strong> Resto da divisão</li>
+                <li><strong>++</strong> Incremento</li>
+                <li><strong>--</strong> Decremento</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>2. Experimenta os operadores</h2>
+
+            <input type="number" step="any" id="numero1" placeholder="Primeiro número">
+            <input type="number" step="any" id="numero2" placeholder="Segundo número">
+
+            <button onclick="calcular('+')">+</button>
+            <button onclick="calcular('-')">-</button>
+            <button onclick="calcular('*')">×</button>
+            <button onclick="calcular('/')">÷</button>
+            <button onclick="calcular('%')">%</button>
+
+            <p id="resultado">O resultado aparecerá aqui.</p>
+        </section>
+
+        <section>
+            <h2>3. Incremento e Decremento</h2>
+            <p>O incremento soma 1. O decremento subtrai 1.</p>
+
+            <p id="contador">0</p>
+
+            <button onclick="alterarContador(1)">Incrementar +1</button>
+            <button onclick="alterarContador(-1)">Decrementar -1</button>
+            <button onclick="reiniciarContador()">Reiniciar</button>
+        </section>
+
+        <section>
+            <h2>4. O objeto Math</h2>
+            <p>O objeto Math tem métodos para fazer operações matemáticas.</p>
+
+            <input type="number" step="any" id="valorMath" placeholder="Introduz um número decimal">
+
+            <button onclick="arredondar()">Math.round()</button>
+            <button onclick="arredondarParaBaixo()">Math.floor()</button>
+
+            <p id="resultadoMath">Experimenta os métodos Math.</p>
+        </section>
+
+        <section>
+            <h2>5. Lançamento de dado</h2>
+            <p>Usamos Math.random() e Math.floor() para gerar um número entre 1 e 6.</p>
+
+            <p id="faceDado">?</p>
+
+            <button onclick="lancarDado()">Lançar o dado</button>
+            <p id="resultadoDado">Clica no botão para começar!</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Projeto 3 — Eu ensino JavaScript | AIB</p>
+        <p>Trabalho realizado por: Gonçalo e Nuno</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
